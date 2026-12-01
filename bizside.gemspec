@@ -47,5 +47,5 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'rails', '>= 5.0.0', '< 7.0.0'
   s.add_development_dependency 'resque', '>= 1.27', '< 3.0.0'
   s.add_development_dependency 'rmagick', '>= 4.2.3'
-  s.add_development_dependency 'sqlite3', '>= 1.3', '< 1.5.0'
+  s.add_development_dependency 'sqlite3', '>= 1.4.4', '< 2.0.0'
 end
