@@ -21,7 +21,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt update
-          sudo apt install -y libsqlite3-dev libmagic-dev libmagick++-dev
+          sudo apt install -y imagemagick libsqlite3-dev libmagic-dev libmagick++-dev
           sudo apt clean all
       - name: Set up Ruby ${{ matrix.ruby-version }}
         uses: ruby/setup-ruby@v1
