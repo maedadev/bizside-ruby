@@ -17,7 +17,7 @@ jobs:
       CONFIG_FILE: ./config/bizside.yml
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install dependencies
         run: |
           sudo apt update
