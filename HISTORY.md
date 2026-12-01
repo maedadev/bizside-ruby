@@ -4,9 +4,6 @@
     * Bizside::Uploader::Exif の auto_orient と strip を、mogrify の上書きではなく convert で処理するように変更
     * 通常の順序（auto_orient の後に strip）では処理結果は変わらない。strip だけを単独で実行した場合は、画像の向きも補正されるようになる
 
-## 3.1.10
-  * v3.1.9 での修正を取り消し、v3.1.9 を廃版に
-
 ## 3.1.8
   * ジョブ監査ログのserver_address取得時にSocket.gethostnameを優先するように変更
 
